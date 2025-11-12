@@ -1,0 +1,122 @@
+html, body {
+  height: 100%;
+}
+*{
+    margin: 0;
+    padding: 0;
+    font-family:'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    background:url("bg.jpeg.jpg") no-repeat center   center fixed;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+
+.app {
+  backdrop-filter: blur(2px);
+  width: 90%;
+  max-width: 500px;
+  margin: 100px auto 0;
+  border-radius: 10px;
+  padding: 30px;
+  color: #fff;
+  border: 1px solid #001e4d;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+}
+
+.app h1{
+    font-size: 25px;
+    color: #0c61f5;
+    font-weight: 600;
+    border-bottom: 1px solid #333;
+    padding-bottom: 30px;
+}
+
+.quiz{
+    padding: 20px 0;
+}
+
+.quiz h2{
+    font-size: 18px;
+    color: #f1f5fc;
+    font-weight: 600;
+}
+
+.btn{
+    background: #ffffff61;
+    color: #100f13;
+    font-weight: bold;
+    width: 100%;
+    border: 1px solid #222;
+    padding: 10px;
+    margin: 10px 0;
+    text-align: left;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn:hover:not([disabled]){
+    background: #222;
+    color: #fff;
+    transition: all .2s ease;
+}
+
+.btn:disabled{
+    cursor: no-drop;
+}
+
+#next-btn{
+    background: #001e4d;
+    color: #fff;
+    font-weight: 500;
+    width: 150px;
+    border: 0;
+    padding: 10px;
+    margin: 20px auto 0;
+    border-radius: 4px;
+    cursor: pointer;
+    display: none;
+}
+
+.correct{
+    background: #4ccd48;
+    transition: all .3s ease-in;
+}
+.incorrect{
+    background: #c70e0e;
+    color: rgb(255, 255, 255);
+}
+
+  .er {
+    color: #4a9af6;
+    font-size: 15px;
+    cursor: pointer;
+    text-decoration: none;
+   }
+
+   .end {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: small;
+    padding: 10px;
+    }
+    .end a{
+    font-size: small;
+
+    }
+    .end h4{
+        text-transform: none;
+        color: #fff;
+    }
+
+    .er:hover {
+      text-shadow: 0 0 5px #0c86d8, 0 0 10px #07e2ff, 0 0 20px #07e6ff,
+        0 0 40px #0762ff, 0 0 80px #079cff;
+   }
