@@ -48,7 +48,7 @@ const questions = [
     },
 
     {
-        question: "What is the hardest natural substance on Earth?",
+        question: "Who wrote the Indian Constitution?",
         answers: [
 
             { text: "B. R. Ambedkar", correct: true },
